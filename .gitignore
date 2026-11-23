@@ -1,0 +1,8 @@
+.local/
+__pycache__/
+*.pyc
+*.pcap
+*.pcapng
+*.mp4
+
+.env

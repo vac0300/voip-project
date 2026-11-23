@@ -1,0 +1,41 @@
+name: voip-peer-calls
+x-peercalls: &peercalls
+  image: ghcr.io/peer-calls/peer-calls:latest
+  pull_policy: never
+  network_mode: host
+  restart: unless-stopped
+  volumes:
+    - ./.local/tls/server.crt:/tls/server.crt:ro
+    - ./.local/tls/server.key:/tls/server.key:ro
+x-environment: &environment
+  PEERCALLS_BIND_HOST: '${SERVER_IPV6:?Najprv je potrebne spustit bash setup.sh start}'
+  PEERCALLS_TLS_CERT: /tls/server.crt
+  PEERCALLS_TLS_KEY: /tls/server.key
+  PEERCALLS_STORE_TYPE: memory
+  PEERCALLS_ICE_SERVER_URLS: ''
+services:
+  mesh:
+    <<: *peercalls
+    environment:
+      <<: *environment
+      PEERCALLS_BIND_PORT: '3000'
+      PEERCALLS_NETWORK_TYPE: mesh
+      PEERCALLS_ICE_SERVER_URLS: "stun:stun.nextcloud.com:443"
+  sfu:
+    <<: *peercalls
+    environment:
+      <<: *environment
+      PEERCALLS_BIND_PORT: '3001'
+      PEERCALLS_NETWORK_TYPE: sfu
+      PEERCALLS_ICE_SERVER_URLS: "stun:stun.nextcloud.com:443"
+      PEERCALLS_NETWORK_SFU_PROTOCOLS: udp6
+      PEERCALLS_NETWORK_SFU_INTERFACES: '${LAB_IFACE:?Najprv je potrebne spustit bash setup.sh start}'
+      PEERCALLS_NETWORK_SFU_UDP_PORT_MIN: '40000'
+      PEERCALLS_NETWORK_SFU_UDP_PORT_MAX: '40100'
+  web:
+    image: nginx:alpine
+    network_mode: host
+    restart: unless-stopped
+    volumes:
+      - ./web:/usr/share/nginx/html:ro
+      - ./.local/nginx.conf:/etc/nginx/conf.d/default.conf:ro
