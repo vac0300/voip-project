@@ -1,0 +1,7 @@
+mode,client,upload_mbps,download_mbps,ipv4_rtp_like_packets,unknown_rtp_like_packets,consistent
+mesh,2001:718:1001:2d0:3256:fff:fe81:1985,4.443737,4.459167,0,0,True
+mesh,2001:718:1001:2d0:3256:fff:fe81:179f,4.459299,4.453414,0,0,True
+mesh,2001:718:1001:2d0:3256:fff:fe81:1b46,4.459242,4.451524,0,0,True
+sfu,2001:718:1001:2d0:3256:fff:fe81:1985,2.142344,3.815886,0,0,True
+sfu,2001:718:1001:2d0:3256:fff:fe81:179f,1.606107,4.351008,0,0,True
+sfu,2001:718:1001:2d0:3256:fff:fe81:1b46,2.202724,3.767585,0,0,True

@@ -1,0 +1,220 @@
+{
+  "seconds": 30,
+  "unit": "Mbit/s (UDP datagrams, RTP-like packets)",
+  "addresses": {
+    "A": "2001:718:1001:2d0:3256:fff:fe81:1985",
+    "B": "2001:718:1001:2d0:3256:fff:fe81:179f",
+    "C": "2001:718:1001:2d0:3256:fff:fe81:1b46",
+    "S": "2001:718:1001:2c8::1234"
+  },
+  "modes": {
+    "mesh": [
+      {
+        "client": "2001:718:1001:2d0:3256:fff:fe81:1985",
+        "links": [
+          {
+            "src": "2001:718:1001:2d0:3256:fff:fe81:1985",
+            "dst": "2001:718:1001:2d0:3256:fff:fe81:179f",
+            "packets": 8521,
+            "udp_bytes": 8333372,
+            "mbps": 2.222233
+          },
+          {
+            "src": "2001:718:1001:2d0:3256:fff:fe81:1985",
+            "dst": "2001:718:1001:2d0:3256:fff:fe81:1b46",
+            "packets": 8522,
+            "udp_bytes": 8330640,
+            "mbps": 2.221504
+          },
+          {
+            "src": "2001:718:1001:2d0:3256:fff:fe81:179f",
+            "dst": "2001:718:1001:2d0:3256:fff:fe81:1985",
+            "packets": 8543,
+            "udp_bytes": 8364608,
+            "mbps": 2.230562
+          },
+          {
+            "src": "2001:718:1001:2d0:3256:fff:fe81:1b46",
+            "dst": "2001:718:1001:2d0:3256:fff:fe81:1985",
+            "packets": 8540,
+            "udp_bytes": 8357267,
+            "mbps": 2.228605
+          }
+        ],
+        "upload_mbps": 4.443737,
+        "download_mbps": 4.459167,
+        "ipv4_rtp_like_packets": 0,
+        "unknown_rtp_like_packets": 0,
+        "missing_links": [],
+        "unexpected_links": [],
+        "capture": "mesh_A.pcap",
+        "consistent": true
+      },
+      {
+        "client": "2001:718:1001:2d0:3256:fff:fe81:179f",
+        "links": [
+          {
+            "src": "2001:718:1001:2d0:3256:fff:fe81:1985",
+            "dst": "2001:718:1001:2d0:3256:fff:fe81:179f",
+            "packets": 8525,
+            "udp_bytes": 8337912,
+            "mbps": 2.223443
+          },
+          {
+            "src": "2001:718:1001:2d0:3256:fff:fe81:179f",
+            "dst": "2001:718:1001:2d0:3256:fff:fe81:1985",
+            "packets": 8544,
+            "udp_bytes": 8364817,
+            "mbps": 2.230618
+          },
+          {
+            "src": "2001:718:1001:2d0:3256:fff:fe81:179f",
+            "dst": "2001:718:1001:2d0:3256:fff:fe81:1b46",
+            "packets": 8547,
+            "udp_bytes": 8357554,
+            "mbps": 2.228681
+          },
+          {
+            "src": "2001:718:1001:2d0:3256:fff:fe81:1b46",
+            "dst": "2001:718:1001:2d0:3256:fff:fe81:179f",
+            "packets": 8556,
+            "udp_bytes": 8362391,
+            "mbps": 2.229971
+          }
+        ],
+        "upload_mbps": 4.459299,
+        "download_mbps": 4.453414,
+        "ipv4_rtp_like_packets": 0,
+        "unknown_rtp_like_packets": 0,
+        "missing_links": [],
+        "unexpected_links": [],
+        "capture": "mesh_B.pcap",
+        "consistent": true
+      },
+      {
+        "client": "2001:718:1001:2d0:3256:fff:fe81:1b46",
+        "links": [
+          {
+            "src": "2001:718:1001:2d0:3256:fff:fe81:1985",
+            "dst": "2001:718:1001:2d0:3256:fff:fe81:1b46",
+            "packets": 8526,
+            "udp_bytes": 8336112,
+            "mbps": 2.222963
+          },
+          {
+            "src": "2001:718:1001:2d0:3256:fff:fe81:179f",
+            "dst": "2001:718:1001:2d0:3256:fff:fe81:1b46",
+            "packets": 8547,
+            "udp_bytes": 8357103,
+            "mbps": 2.228561
+          },
+          {
+            "src": "2001:718:1001:2d0:3256:fff:fe81:1b46",
+            "dst": "2001:718:1001:2d0:3256:fff:fe81:1985",
+            "packets": 8540,
+            "udp_bytes": 8356764,
+            "mbps": 2.22847
+          },
+          {
+            "src": "2001:718:1001:2d0:3256:fff:fe81:1b46",
+            "dst": "2001:718:1001:2d0:3256:fff:fe81:179f",
+            "packets": 8558,
+            "udp_bytes": 8365393,
+            "mbps": 2.230771
+          }
+        ],
+        "upload_mbps": 4.459242,
+        "download_mbps": 4.451524,
+        "ipv4_rtp_like_packets": 0,
+        "unknown_rtp_like_packets": 0,
+        "missing_links": [],
+        "unexpected_links": [],
+        "capture": "mesh_C.pcap",
+        "consistent": true
+      }
+    ],
+    "sfu": [
+      {
+        "client": "2001:718:1001:2d0:3256:fff:fe81:1985",
+        "links": [
+          {
+            "src": "2001:718:1001:2d0:3256:fff:fe81:1985",
+            "dst": "2001:718:1001:2c8::1234",
+            "packets": 8006,
+            "udp_bytes": 8033789,
+            "mbps": 2.142344
+          },
+          {
+            "src": "2001:718:1001:2c8::1234",
+            "dst": "2001:718:1001:2d0:3256:fff:fe81:1985",
+            "packets": 14571,
+            "udp_bytes": 14309571,
+            "mbps": 3.815886
+          }
+        ],
+        "upload_mbps": 2.142344,
+        "download_mbps": 3.815886,
+        "ipv4_rtp_like_packets": 0,
+        "unknown_rtp_like_packets": 0,
+        "missing_links": [],
+        "unexpected_links": [],
+        "capture": "sfu_A.pcap",
+        "consistent": true
+      },
+      {
+        "client": "2001:718:1001:2d0:3256:fff:fe81:179f",
+        "links": [
+          {
+            "src": "2001:718:1001:2d0:3256:fff:fe81:179f",
+            "dst": "2001:718:1001:2c8::1234",
+            "packets": 6357,
+            "udp_bytes": 6022900,
+            "mbps": 1.606107
+          },
+          {
+            "src": "2001:718:1001:2c8::1234",
+            "dst": "2001:718:1001:2d0:3256:fff:fe81:179f",
+            "packets": 16212,
+            "udp_bytes": 16316280,
+            "mbps": 4.351008
+          }
+        ],
+        "upload_mbps": 1.606107,
+        "download_mbps": 4.351008,
+        "ipv4_rtp_like_packets": 0,
+        "unknown_rtp_like_packets": 0,
+        "missing_links": [],
+        "unexpected_links": [],
+        "capture": "sfu_B.pcap",
+        "consistent": true
+      },
+      {
+        "client": "2001:718:1001:2d0:3256:fff:fe81:1b46",
+        "links": [
+          {
+            "src": "2001:718:1001:2d0:3256:fff:fe81:1b46",
+            "dst": "2001:718:1001:2c8::1234",
+            "packets": 8196,
+            "udp_bytes": 8260216,
+            "mbps": 2.202724
+          },
+          {
+            "src": "2001:718:1001:2c8::1234",
+            "dst": "2001:718:1001:2d0:3256:fff:fe81:1b46",
+            "packets": 14417,
+            "udp_bytes": 14128444,
+            "mbps": 3.767585
+          }
+        ],
+        "upload_mbps": 2.202724,
+        "download_mbps": 3.767585,
+        "ipv4_rtp_like_packets": 0,
+        "unknown_rtp_like_packets": 0,
+        "missing_links": [],
+        "unexpected_links": [],
+        "capture": "sfu_C.pcap",
+        "consistent": true
+      }
+    ]
+  }
+}
